@@ -1,0 +1,33 @@
+{
+  "name": "cointickerapi",
+  "version": "1.0.2",
+  "description": "CoinTicker is a dynamic pricing and monitoring tool that provides current updates on the Pi price in relation to the product value in fiat, as provided by the merchant.",
+  "main": "src/index.js",            
+  "module": "src/index.js",           
+  "exports": {
+    ".": {
+      "import": "./index.js",
+      "require": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AbdulRazak-Naeate/cointicker-npm-package.git"
+  },
+  "keywords": [
+    "Pi Network","Dynamic Pricing","CoinTicker","Cryptocurrency","Fiat Value","Merchant Tools","Price Monitoring","Pi Price","Crypto Pricing","Real-time Updates"
+  ],
+  "author": "CointicerkAPI",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AbdulRazak-Naeate/cointicker-npm-package/issues"
+  },
+  "homepage": "https://github.com/AbdulRazak-Naeate/cointicker-npm-package#readme",
+  "dependencies": {
+    "react": "^19.1.1"
+  }
+}
